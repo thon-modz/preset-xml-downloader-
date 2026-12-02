@@ -422,5 +422,5 @@ Hosting Support: GitHub / Netlify
   <br>
   Simple Access. Organized Presets. Lightweight Experience.
   <br><br>
-  Made with dedication for the community.
+  © Thoni Project Corporation 2026
 </p>
